@@ -1,0 +1,25 @@
+
+{
+  "schemaVersion": 1,
+  "id": "valhala",
+  "version": "${version}",
+  "name": "valhala",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/valhala/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "_valhala.Main"
+    ]
+  },
+  "mixins": [
+    "valhala.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "~26.2",
+    "fabric-api": "*"
+  }
+}
